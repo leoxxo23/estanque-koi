@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf6ea;color:#153f40;font:16px Arial,sans-serif}
+main{width:min(1080px,92%);margin:auto}
+header,section,footer,aside{display:flex;justify-content:space-between;align-items:center}
+header,aside{padding:18px 0;font-size:11px;letter-spacing:1.5px}
+header{border-bottom:1px solid #b9c8bc}
+strong{font-size:18px;letter-spacing:2px;display:flex;align-items:center;gap:10px}
+i{width:24px;height:24px;background:#e5532b;border-radius:50%;animation:flotar 3s ease-in-out infinite}
+@keyframes flotar{50%{transform:translateY(-4px)}}
+section{margin:21px 0}
+h1{font:normal clamp(44px,7vw,82px)/1 Georgia,serif;letter-spacing:-.06em;margin:0}
+em{color:#d74620}
+p{margin:10px 0 0}
+b{font-size:13px;font-weight:normal}
+b:before{content:'';display:inline-block;background:#288276;width:9px;height:9px;border-radius:50%;margin-right:10px;animation:pulso 2s infinite}
+@keyframes pulso{to{box-shadow:0 0 0 10px #28827600}from{box-shadow:0 0 0 0 #28827666}}
+.pausa i,.pausa b:before{animation-play-state:paused}
+.pausa b:before{background:#dc4a21}
+canvas{display:block;width:100%;border-radius:22px;cursor:crosshair;touch-action:manipulation}
+footer{gap:6%;margin:22px 0}
+footer>div{flex:1}
+footer>div:first-child{flex:1.4}
+small{display:block;font:bold 11px Arial;letter-spacing:1.6px;margin-bottom:10px}
+.grupo{display:flex;gap:8px}
+button{width:100%;height:44px;border:1px solid #83a29a;background:transparent;color:inherit;border-radius:40px;font:bold 15px Arial;cursor:pointer;transition:transform .2s,background .3s}
+button:hover{transform:translateY(-3px);background:#e0ebe2}
+button[aria-pressed=true]{background:#c93f1c;border-color:#c93f1c;color:white}
+#pausa{background:#143f40;color:white}
+input{accent-color:#c93f1c;width:100%;margin:0;height:44px;cursor:pointer}
+output{float:right;color:#be371a}
+aside{border-top:1px solid #b9c8bc;letter-spacing:.6px}
+@media(max-width:700px){
+header span{font-size:9px;max-width:155px;text-align:right}
+b{font-size:11px;white-space:nowrap}
+section{display:block;position:relative}
+p{font-size:14px;line-height:1.4}
+b{display:block;margin-top:10px}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+footer>div:first-child{grid-column:1/-1}
+aside{font-size:10px}
+canvas{border-radius:14px}
+}
